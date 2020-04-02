@@ -1,2 +1,2 @@
 ### Minions
-* Monk
+* [Monk](https://github.com/Tableu/SOMAS/wiki/Monk)
