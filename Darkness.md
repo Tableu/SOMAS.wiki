@@ -1,1 +1,1 @@
-A mysterious group of alien/unknown creatures. They have few distinguishing features.
+A mysterious group of alien/unknown creatures. They have few distinguishing features and their motives are unknown. Appear rarely and are not antagonistic towards the player until a certain point in the game.
