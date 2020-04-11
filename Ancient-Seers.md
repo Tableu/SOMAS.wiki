@@ -1,0 +1,1 @@
+Centuries old earthen creatures (robot-like?) who have decayed/malfunctioned over time. Their wisdom and knowledge has become twisted by fear. 
