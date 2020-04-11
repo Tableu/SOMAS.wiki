@@ -4,3 +4,4 @@
 ## Code
 * [Enemy AI](https://github.com/Tableu/SOMAS/wiki/Enemy-AI)
 ## Areas
+* [Fire Cult Lair](https://github.com/Tableu/SOMAS/wiki/Fire-Cult-Lair)
