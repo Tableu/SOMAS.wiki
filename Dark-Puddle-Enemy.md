@@ -1,0 +1,1 @@
+Initially looks like a puddle of water, but pops out and attacks the player when they get too close. Once aggroed by the player this enemy will alternate between following them in puddle form and popping out to attack them.
