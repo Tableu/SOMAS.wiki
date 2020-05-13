@@ -11,3 +11,4 @@
 * [Combat](https://github.com/Tableu/SOMAS/wiki/Combat)
 ### Lore
 * [Story](https://github.com/Tableu/SOMAS/wiki/Story)
+* [Player](https://github.com/Tableu/SOMAS/wiki/Player
