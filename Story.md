@@ -11,4 +11,6 @@ Can be important for designing an enemy's attacks and behavior. How does the ene
 What happens when emotions go out of control? The mysterious dark energy alters enemy behavior and appearance, representing the negative extremes of an emotion. 
 
 ## Storyline:
-A traveler arrives in a ruined land, searching for a treasure. As they explore the land they encounter it's inhabitants and a mysterious dark energy that twists everything it touches.
+Premise 1: A traveler arrives in a ruined land, searching for a treasure. As they explore the land they encounter it's inhabitants and a mysterious dark energy that twists everything it touches.
+
+Premise 2: A group of explorers seek to colonize an ancient land. The player is one of these explorers who is tasked with investigating the ruins and the remaining fragments of past inhabitants.
