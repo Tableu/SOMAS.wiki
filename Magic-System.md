@@ -1,3 +1,7 @@
+## Magic Types
+### Fire
+### Water
+### Earth
 ## Mana System
 Encourages players to use a variety of magic types. Use of certain magic adds mana and others subtract mana. Could have separate mana bars for each magic type.
 
