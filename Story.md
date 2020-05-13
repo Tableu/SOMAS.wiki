@@ -1,13 +1,13 @@
-# Themes:
+## Themes:
 Themes play a central role in the storyline and affect the overall design of the enemy factions (attacks, art, lore, individual enemies etc)
 
-## Interaction between emotions
+### Interaction between emotions
 Important for the lore of the different factions. How do the various factions interact and affect each other? For example the fire cultists and water monks could be natural enemies.
 
-## Expression of emotions
+### Expression of emotions
 Can be important for designing an enemy's attacks and behavior. How does the enemy's behavior reflect how it's emotion can be expressed?
 
-## Mental health
+### Mental health
 What happens when emotions go out of control? The mysterious dark energy alters enemy behavior and appearance, representing the negative extremes of an emotion. 
 
 ## Storyline:
