@@ -14,3 +14,5 @@ What happens when emotions go out of control? The mysterious dark energy alters 
 Premise 1: A traveler arrives in a ruined land, searching for a treasure. As they explore the land they encounter it's inhabitants and a mysterious dark energy that twists everything it touches.
 
 Premise 2: A group of explorers seek to colonize an ancient land. The player is one of these explorers who is tasked with investigating the ruins and the remaining fragments of past inhabitants.
+
+Premise 3: The player is a scholar who investigates rumors of a mysterious dark energy in the area. Accompanied by their trusty animal mount, the player uses their innate magical abilities to explore the land and find the source of the dark energy.
