@@ -1,0 +1,1 @@
+A mostly peaceful area with rivers and small mountains that is home to the water monks. The water monks ruined temple and other ruins can be found here, haunted by dark mysterious enemies.
