@@ -1,5 +1,3 @@
-### Code
-* [Enemy AI](https://github.com/Tableu/SOMAS/wiki/Enemy-AI)
 ### Areas
 * [Fire Cult Lair](https://github.com/Tableu/SOMAS/wiki/Fire-Cult-Lair)
 * [Water Monk Area](https://github.com/Tableu/SOMAS/wiki/Water-Monk-Area)
