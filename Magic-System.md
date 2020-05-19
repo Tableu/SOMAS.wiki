@@ -1,6 +1,8 @@
 ## Magic Types
 ### Fire
+Centered around building up heat through repeated spells to release larger/more destructive spells.
 ### Water
+Based on manipulating water in its 3 states as projectiles with different properties for each state. The player shifts water from and to each state through a variety of spells that also serve as attacks.
 ### Earth
 ## Mana System
 ### Traditional Mana System
