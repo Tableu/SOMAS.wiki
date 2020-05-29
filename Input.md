@@ -1,0 +1,1 @@
+Main core surrounded by smaller magic cores of each type. Use the joystick or mouse to select sub cores
