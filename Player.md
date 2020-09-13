@@ -1,7 +1,5 @@
-### Mount
-The player has a trusty bird that serves as their main method of transportation between areas. Either flying or grounded.
 ### Origins
-The player is a sorcerer/magician/scholar from a distant land. 
+The player washed up on the shore with amnesia. They seek a way to regain their memories through magic.
 ### Motivations
-* Searching for magical energy (dark energy)
-* Investigating on behalf of university/kingdom
+* Recover memory
+* Find their way home
