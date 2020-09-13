@@ -1,0 +1,1 @@
+Located between the beach and the river/river village. Home to the tutorial character (maybe other npcs as well). Where the player learns to wield magic and is introduced to core game mechanics.
