@@ -16,3 +16,5 @@ Premise 1: A traveler arrives in a ruined land, searching for a treasure. As the
 Premise 2: A group of explorers seek to colonize an ancient land. The player is one of these explorers who is tasked with investigating the ruins and the remaining fragments of past inhabitants.
 
 Premise 3: The player is a scholar who investigates rumors of a mysterious dark energy in the area. Accompanied by their trusty animal mount, the player uses their innate magical abilities to explore the land and find the source of the dark energy.
+
+Premise 4: The player washes up on shore with amnesia. They are rescued by a tutorial character who teaches them how to wield magic. They embark on a journey to recover their memories.
