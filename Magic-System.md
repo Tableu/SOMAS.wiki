@@ -2,8 +2,11 @@
 ### Fire
 Centered around building up heat through repeated spells to release larger/more destructive spells.
 ### Water
-Based on manipulating water in its 3 states as projectiles with different properties for each state. The player shifts water from and to each state through a variety of spells that also serve as attacks.
+Steam (Water+Fire)
+Ice (Water+Earth)
 ### Earth
+Wood (Earth+Water)
+Metal (Earth+Fire)
 ## Mana System
 ### Traditional Mana System
 A single mana bar with a base mana regen and spells costing mana
