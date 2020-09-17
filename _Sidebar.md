@@ -2,6 +2,7 @@
 * [Fire Cult Lair](https://github.com/Tableu/SOMAS/wiki/Fire-Cult-Lair)
 * [Tutorial Area](https://github.com/Tableu/SOMAS/wiki/Tutorial-Area)
 * [River](https://github.com/Tableu/SOMAS/wiki/River)
+* [Water Monk Village](https://github.com/Tableu/SOMAS/wiki/Water-Monk-Village)
 ### Game Mechanics
 * [Combat](https://github.com/Tableu/SOMAS/wiki/Combat)
 * [Magic System](https://github.com/Tableu/SOMAS/wiki/Magic-System)
