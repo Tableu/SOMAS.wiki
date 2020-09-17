@@ -1,0 +1,1 @@
+Surrounded by rice paddies. Located on the side/slope of a hill in the west end of the river area. Based off of kampung villages and chinese farming villages.
