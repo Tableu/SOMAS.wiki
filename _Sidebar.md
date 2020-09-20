@@ -3,7 +3,7 @@
 * [Tutorial Area](https://github.com/Tableu/SOMAS/wiki/Tutorial-Area)
 * [River](https://github.com/Tableu/SOMAS/wiki/River)
 * [Water Monk Village](https://github.com/Tableu/SOMAS/wiki/Water-Monk-Village)
-* [Tea Maker Home](https://github.com/Tableu/SOMAS/wiki/Tea-Village)
+* [Tea Village](https://github.com/Tableu/SOMAS/wiki/Tea-Village)
 ### Game Mechanics
 * [Combat](https://github.com/Tableu/SOMAS/wiki/Combat)
 * [Magic System](https://github.com/Tableu/SOMAS/wiki/Magic-System)
