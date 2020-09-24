@@ -1,0 +1,1 @@
+An ancient mage or knight that is reawakened by tampering with dark magic. Once a great protector of an ancient empire.
