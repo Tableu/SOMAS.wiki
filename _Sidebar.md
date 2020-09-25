@@ -13,4 +13,4 @@
 * [Player](https://github.com/Tableu/SOMAS/wiki/Player)
 * [Enemy Groups](https://github.com/Tableu/SOMAS/wiki/Enemy-Groups)
 ### Characters
-* [Amnesiac](https://github.com/Tableu/SOMAS/wiki/Amnesiac-Invader)
+* [Aizen](https://github.com/Tableu/SOMAS/wiki/Amnesiac-Invader)
