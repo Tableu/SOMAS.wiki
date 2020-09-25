@@ -1,0 +1,1 @@
+An unamed scholar who has traveled to study the magic in the area.
