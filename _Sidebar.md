@@ -15,3 +15,4 @@
 ### Characters
 * [Aizen (Amnesiac-Invader)](https://github.com/Tableu/SOMAS/wiki/Amnesiac-Invader)
 * [Ra'hc (Awakened Ancient)](https://github.com/Tableu/SOMAS/wiki/Ra'hc-(Awakened-Ancient))
+* [The Professor](https://github.com/Tableu/SOMAS/wiki/The-Professor)
