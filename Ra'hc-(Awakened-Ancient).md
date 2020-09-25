@@ -1,0 +1,1 @@
+Once a protector of the ancients, Ra'hc is awakened from slumber by hints of dark magic.
