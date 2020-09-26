@@ -2,7 +2,7 @@
 * [Aegnis](https://github.com/Tableu/SOMAS/wiki/Aegnis)
 * [Fire Cult Lair](https://github.com/Tableu/SOMAS/wiki/Fire-Cult-Lair)
 * [Tutorial Area](https://github.com/Tableu/SOMAS/wiki/Tutorial-Area)
-* [River](https://github.com/Tableu/SOMAS/wiki/River)
+* [River](https://github.com/Tableu/SOMAS/wiki/Keagas-Mountains-(River))
 * [Water Monk Village](https://github.com/Tableu/SOMAS/wiki/Water-Monk-Village)
 * [Hilly Tea Area](https://github.com/Tableu/SOMAS/wiki/Hilly-Tea-Area)
 * [Tea Village](https://github.com/Tableu/SOMAS/wiki/Tea-Village)
