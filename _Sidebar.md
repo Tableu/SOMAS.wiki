@@ -1,4 +1,5 @@
 ### Areas
+* [Aegnis](https://github.com/Tableu/SOMAS/wiki/Aegnis)
 * [Fire Cult Lair](https://github.com/Tableu/SOMAS/wiki/Fire-Cult-Lair)
 * [Tutorial Area](https://github.com/Tableu/SOMAS/wiki/Tutorial-Area)
 * [River](https://github.com/Tableu/SOMAS/wiki/River)
