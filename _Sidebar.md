@@ -1,7 +1,7 @@
 ### Areas
 * [Aegnis](https://github.com/Tableu/SOMAS/wiki/Aegnis)
 * [Fire Cult Lair](https://github.com/Tableu/SOMAS/wiki/Fire-Cult-Lair)
-* [Tutorial Area](https://github.com/Tableu/SOMAS/wiki/Tutorial-Area)
+* [West Beach (Tutorial Area)](https://github.com/Tableu/SOMAS/wiki/West-Beach-(Tutorial-Area))
 * [Keagas Mountains (River)](https://github.com/Tableu/SOMAS/wiki/Keagas-Mountains-(River))
 * [Keagas Village (Water Monk)](https://github.com/Tableu/SOMAS/wiki/Keagas-Village-(Water-Monk))
 * [Aegnis Highlands (Tea Area)](https://github.com/Tableu/SOMAS/wiki/Aegis-Highlands-(Tea-Area))
