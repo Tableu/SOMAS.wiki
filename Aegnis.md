@@ -1,0 +1,1 @@
+Main setting for SOMAS. Made up of the western coast of a larger continent.
