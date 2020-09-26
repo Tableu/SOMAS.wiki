@@ -4,7 +4,7 @@
 * [Tutorial Area](https://github.com/Tableu/SOMAS/wiki/Tutorial-Area)
 * [Keagas Mountains (River)](https://github.com/Tableu/SOMAS/wiki/Keagas-Mountains-(River))
 * [Keagas Village (Water Monk)](https://github.com/Tableu/SOMAS/wiki/Keagas-Village-(Water-Monk))
-* [Hilly Tea Area](https://github.com/Tableu/SOMAS/wiki/Hilly-Tea-Area)
+* [Aegnis Highlands (Tea Area)](https://github.com/Tableu/SOMAS/wiki/Aegis-Highlands-(Tea-Area))
 * [Tea Village](https://github.com/Tableu/SOMAS/wiki/Tea-Village)
 ### Game Mechanics
 * [Combat](https://github.com/Tableu/SOMAS/wiki/Combat)
