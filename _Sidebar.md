@@ -3,7 +3,7 @@
 * [Fire Cult Lair](https://github.com/Tableu/SOMAS/wiki/Fire-Cult-Lair)
 * [Tutorial Area](https://github.com/Tableu/SOMAS/wiki/Tutorial-Area)
 * [Keagas Mountains (River)](https://github.com/Tableu/SOMAS/wiki/Keagas-Mountains-(River))
-* [Water Monk Village](https://github.com/Tableu/SOMAS/wiki/Water-Monk-Village)
+* [Keagas Village (Water Monk)](https://github.com/Tableu/SOMAS/wiki/Keagas-Village-(Water-Monk))
 * [Hilly Tea Area](https://github.com/Tableu/SOMAS/wiki/Hilly-Tea-Area)
 * [Tea Village](https://github.com/Tableu/SOMAS/wiki/Tea-Village)
 ### Game Mechanics
