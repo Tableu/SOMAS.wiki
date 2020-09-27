@@ -10,6 +10,7 @@
 * [Combat](https://github.com/Tableu/SOMAS/wiki/Combat)
 ### [Magic](https://github.com/Tableu/SOMAS/wiki/Magic-System)
 * [Ice Magic](https://github.com/Tableu/SOMAS/wiki/Ice-Magic-(Water-Fire))
+* [Water Magic](https://github.com/Tableu/SOMAS/wiki/Water-Magic)
 ### Lore
 * [Story](https://github.com/Tableu/SOMAS/wiki/Story)
 * [Player](https://github.com/Tableu/SOMAS/wiki/Player)
