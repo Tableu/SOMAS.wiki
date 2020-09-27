@@ -12,6 +12,7 @@
 * [Ice](https://github.com/Tableu/SOMAS/wiki/Ice-Magic-(Water-Fire))
 * [Water](https://github.com/Tableu/SOMAS/wiki/Water-Magic)
 * [Fire](https://github.com/Tableu/SOMAS/wiki/Fire-Magic)
+* [Metal](https://github.com/Tableu/SOMAS/wiki/Metal-Magic)
 ### Lore
 * [Story](https://github.com/Tableu/SOMAS/wiki/Story)
 * [Player](https://github.com/Tableu/SOMAS/wiki/Player)
