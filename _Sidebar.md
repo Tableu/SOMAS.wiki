@@ -8,7 +8,8 @@
 * [Highlands Village (Tea Makers)](https://github.com/Tableu/SOMAS/wiki/Highlands-Village-(Tea-Makers))
 ### Game Mechanics
 * [Combat](https://github.com/Tableu/SOMAS/wiki/Combat)
-* [Magic System](https://github.com/Tableu/SOMAS/wiki/Magic-System)
+### [Magic](https://github.com/Tableu/SOMAS/wiki/Magic-System)
+* [Ice Magic](https://github.com/Tableu/SOMAS/wiki/Ice-Magic-(Water--Fire))
 ### Lore
 * [Story](https://github.com/Tableu/SOMAS/wiki/Story)
 * [Player](https://github.com/Tableu/SOMAS/wiki/Player)
