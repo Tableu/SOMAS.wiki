@@ -1,1 +1,1 @@
-Levels consist of a background and a foreground. Background elements are less detailed and are layered to give a sense of depth. Foreground elements are within reach of the player, while background objects are far away.
+Levels consist of a background and a foreground. Background elements are less detailed and are far away objects within view of the player. Foreground objects are within reach of the player. Foreground and background versions of each element may be needed, with different levels of detail and scale.
