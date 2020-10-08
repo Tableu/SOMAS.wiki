@@ -1,3 +1,4 @@
+### Art
 ### Areas
 * [Aegnis](https://github.com/Tableu/SOMAS/wiki/Aegnis)
 * [Fire Cult Lair](https://github.com/Tableu/SOMAS/wiki/Fire-Cult-Lair)
