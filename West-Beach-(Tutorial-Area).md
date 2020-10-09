@@ -4,3 +4,4 @@ Located between the beach and the river/river village. Home to the tutorial char
 * Foreground: Rocks, sand, cliffs, arbutus trees
 
 ![](https://www.vmcdn.ca/f/files/via/images/northern-vancouver-island.jpg;w=960)
+![](https://thumbs.dreamstime.com/z/beautiful-coastal-cliffs-coniferous-forest-rainy-weather-west-vancouver-british-columbia-canada-coastal-cliffs-159122508.jpg)
