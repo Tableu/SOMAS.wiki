@@ -2,3 +2,5 @@ Located between the beach and the river/river village. Home to the tutorial char
 ## Art
 * Background (Back to front): Sky, ocean, coastal cliffs, beach
 * Foreground: Rocks, sand, cliffs, arbutus trees
+
+![](https://www.vmcdn.ca/f/files/via/images/northern-vancouver-island.jpg;w=960)
